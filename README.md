@@ -28,6 +28,7 @@ This repository contains the following projects and files:
 ├───  📁[CPP-Modules](https://github.com/eduaserr/CPP-Modules)\
 ├───  📁[cub3d](https://github.com/eduaserr/cub3d)\
 ├───  📁[Inception](https://github.com/eduaserr/Inception/)\
+├───  📁[IRC](https://github.com/Santiago-Scheinig/IRC)\
 ├───  📁[NetPractice](https://github.com/eduaserr/NetPractice)\
 └───  📁[So_Long](https://github.com/eduaserr/So_Long)
 
@@ -44,6 +45,7 @@ Each directory represents a different project or component within the 42cursus c
 - **[CPP-Modules](https://github.com/eduaserr/CPP-Modules)**: A collection of C++ modules and exercises focused on OOP fundamentals.
 - **[cub3d](https://github.com/eduaserr/cub3d)**: A 3D raycasting game engine inspired by Wolfenstein, built with MLX42.
 - **[Inception](https://github.com/eduaserr/Inception)**: A Docker-based system administration project that deploys a WordPress stack with NGINX, PHP-FPM, and MariaDB.
+- **[IRC](https://github.com/Santiago-Scheinig/IRC)**: A C++98 IRC server supporting authentication, channels, private messaging, and a DCC file-transfer bot.
 - **[NetPractice](https://github.com/eduaserr/NetPractice)**: Networking exercises (10 levels) focused on IP addressing, subnetting, routing and gateway configuration.
 - **[So_Long](https://github.com/eduaserr/So_Long)**: A small 2D game project.
 
