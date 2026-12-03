@@ -12,6 +12,12 @@ This repository contains the following projects and files:
 │	├─────	📁[Exam03](https://github.com/eduaserr/Exam03)\
 │	│	┌──────	📁[ft_printf](https://github.com/eduaserr/42-exam/tree/main/Exam03/ft_printf)\
 │	└	┴──────	📁[get_next_line](https://github.com/eduaserr/42-exam/tree/main/Exam03/get_next_line)\
+│	├─────	📁[Exam05](https://github.com/eduaserr/42-exam/tree/main/Exam05)\
+│	│	├──────	📁[bigInt](https://github.com/eduaserr/42-exam/tree/main/Exam05/bigInt)\
+│	│	├──────	📁[life](https://github.com/eduaserr/42-exam/tree/main/Exam05/life)\
+│	│	├──────	📁[polyset](https://github.com/eduaserr/42-exam/tree/main/Exam05/polyset)\
+│	│	└──────	📁[vect2](https://github.com/eduaserr/42-exam/tree/main/Exam05/vect2)\
+│	└─────	📁[Exam06](https://github.com/eduaserr/42-exam/tree/main/Exam06)\
 ├───  📁[ft_printf](https://github.com/eduaserr/ft_printf)\
 ├───  📁[Get_Next_Line](https://github.com/eduaserr/Get_Next_Line)\
 ├───  📁[Libft](https://github.com/eduaserr/Libft)\
